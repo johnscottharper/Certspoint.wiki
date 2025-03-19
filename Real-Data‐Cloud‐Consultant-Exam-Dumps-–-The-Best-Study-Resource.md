@@ -1,4 +1,4 @@
-#**CertificationsPoint for Salesforce Data Cloud Data-Cloud-Consultant – Salesforce Certified Data Cloud Consultant (WI25) Exam**
+# **CertificationsPoint for Salesforce Data Cloud Data-Cloud-Consultant – Salesforce Certified Data Cloud Consultant (WI25) Exam**
 
 Professionals wishing to progress in their careers in cloud computing and data management must pass the Salesforce Data Cloud Certified Consultant exam (WI25). This [**CertificationsPoint**](https://www.certificationspoint.com) attests to your proficiency with Salesforce Data Cloud solutions and equips you for positions requiring in-depth understanding of analytics, data architectures, and Salesforce application integration.
 
